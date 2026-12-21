@@ -7,10 +7,10 @@ I’m a Computer Science and Engineering student at Sabancı University with int
 ## Selected project contributions
 
 - **[OnlineStore — CS308](https://github.com/mertOzbey/cs308-online-store):** configured PostgreSQL and Prisma, implemented Product/Category models and schema migrations, and added 16 integration tests for data integrity.
-- **[GameVault — CS306](https://github.com/bedirhancceylan/GameVault):** translated an ER design into a 26-table MySQL schema with composite keys, weak entities and referential integrity checks.
-- **[Task Completion Analysis — DSA210](https://github.com/bedirhancceylan/DSA210-Project):** analyzed 486 Azure DevOps task records and compared five classifiers using stratified five-fold cross-validation. The Random Forest achieved a held-out test ROC-AUC of 0.741.
+- **[GameVault — CS306](https://github.com/bedirhancceylan/CS306-GameVault):** translated an ER design into a 26-table MySQL schema with composite keys, weak entities and referential integrity checks.
+- **[Task Completion Analysis — DSA210](https://github.com/bedirhancceylan/DSA210-Task-Completion-Analysis):** analyzed 486 Azure DevOps task records and compared five classifiers using stratified five-fold cross-validation. The Random Forest achieved a held-out test ROC-AUC of 0.741.
 - **[InOut — CS310](https://github.com/damland7/inout):** contributed to the design of a social calorie-tracking app, with 15 planned screens and 12 navigation flows. Flutter/Dart, Firebase and Open Food Facts are the planned implementation stack.
-- **[FPGA Mastermind — CS303](https://github.com/bedirhancceylan/fpga-mastermind):** co-developed a two-player Verilog game using finite state machines, modular digital logic and a multiplexed seven-segment display.
+- **[FPGA Mastermind — CS303](https://github.com/bedirhancceylan/CS303-FPGA-Mastermind):** co-developed a two-player Verilog game using finite state machines, modular digital logic and a multiplexed seven-segment display.
 
 ## Team recognition
 
